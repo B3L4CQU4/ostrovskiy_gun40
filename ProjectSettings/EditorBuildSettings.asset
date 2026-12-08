@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Homework/HomeworkScene.unity
+    guid: 649a45a189a65a747bb64e3c888d3311
   m_configObjects: {}
